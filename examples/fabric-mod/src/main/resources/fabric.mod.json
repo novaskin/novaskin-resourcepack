@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "novaskin",
+  "version": "1.0.0",
+  "name": "NovaSkin",
+  "description": "Local HTTP server mod that allows novaskin.me to read/write textures and trigger live resource pack reloads.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["me.novaskin.NovaskinMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.20"
+  }
+}
